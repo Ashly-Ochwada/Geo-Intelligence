@@ -1,0 +1,8 @@
+{
+  "name": "Geospatial Analytics Platform",
+  "description": "An advanced geospatial intelligence platform for Earth observation, satellite imagery, GIS mapping, spatial analysis, and AI-powered land insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
